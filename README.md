@@ -6,6 +6,10 @@ The three-step workflow I used to turn price bars and a list of trade entries in
 
 It runs end to end on synthetic bars and synthetic trades, so no data files are needed.
 
+## Watch
+
+- Video walkthrough: [Data Leakage, Walk-Forward Validation, Purging and Embargo](https://youtu.be/QTZUTdkPCxQ)
+
 ## What problem this solves
 
 You have a list of trades (when you entered, which way, did it win) and price bars for the same symbols. You want a model that says, at entry, how likely a trade is to win. To get there you need features from the bars, joined to each trade using only bars that had already closed, then scaled and modelled without letting the test period leak into training. These three notebooks walk through that pipeline step by step.
